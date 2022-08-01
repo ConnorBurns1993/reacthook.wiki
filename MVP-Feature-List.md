@@ -14,9 +14,9 @@
 * Logged in users can delete their own posts.
 
 # Comments
-Logged in users can create comments.
-Logged in users can edit their comments.
-Logged in users can delete their own comments.
+* Logged in users can create comments.
+* Logged in users can edit their comments.
+* Logged in users can delete their own comments.
 
 # Images
 * Logged in users can add images to their posts or comments.
