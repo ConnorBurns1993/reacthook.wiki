@@ -21,6 +21,13 @@ As a current logged in user...
 * U: I want to be able to edit my comments.
 * D: I want to be able to delete my comments.
 
+# Likes
+As a current logged in user...
+
+* C: I want to be able to add a like to posts and comments.
+* R: I want to be able to see likes.
+* D: I want to be able to revoke my like.
+
 # Messages
 As a current logged in user...
 * C: I want to be able to post messages to my friends.
