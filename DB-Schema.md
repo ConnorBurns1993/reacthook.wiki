@@ -1,9 +1,12 @@
-![Untitled (3)](https://user-images.githubusercontent.com/97809578/182258014-2aa27deb-c569-452c-848e-d1a2875ea410.png)
+
+![Untitled (4)](https://user-images.githubusercontent.com/97809578/182410819-e7a1bdbf-9389-45a8-95d7-fe91c58d4346.png)
+
 
 ## Users
 | Column Name   | Data Type     | detail |
 | ------------- |:-------------:| -----: |
 | id            | INTEGER       | PK, Not Null |
+! picture_id | INTEGER |  |
 | first_name    | VARCHAR       |   Not Null  |
 | last_name     | VARCHAR       |   Not Null  |
 | email         | VARCHAR       |   Not Null, Unique |
@@ -22,6 +25,7 @@
 | ------------- |:-------------:| -----: |
 | id | INTEGER | PK, Not Null |
 | user_id | INTEGER | Not Null |
+| picture_id | INTEGER | |
 | body | TEXT | Not Null |
 | created_at      | DATETIME     | Not Null |
 | updated_at      | DATETIME     | Not Null |
@@ -30,6 +34,7 @@
 | Column Name   | Data Type     | detail |
 | ------------- |:-------------:| -----: |
 | id | INTEGER | PK, Not Null |
+| picture_id | INTEGER | | 
 | post_id | INTEGER | Not Null |
 | user_id | INTEGER | Not Null |
 | parent_comment_id | INTEGER | Not Null |
@@ -66,3 +71,12 @@
 | body | TEXT | |
 | created_at      | DATETIME     | Not Null |
 | updated_at      | DATETIME     | Not Null |
+
+## Pictures
+
+| Column Name   | Data Type     | detail |
+| ------------- |:-------------:| -----: |
+| user_id | INTEGER |
+| post_id | INTEGER |
+| comment_id | INTEGER |
+
